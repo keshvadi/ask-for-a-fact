@@ -1,0 +1,27 @@
+Chance that the experiment shows a difference (two-sided, 5 percent)
+no real difference                              6%
+question v permission, 15 to 35                98%
+question v permission, 30 to 50                92%
+question v permission, 40 to 60                91%
+  same, needless stops 10 to 15                68%
+  same, if only 30 and 40 people take part     83%
+question v warning, 35 to 55                   92%
+question v warning, 35 to 50                   72%
+machine's question v permission, 30 to 50      87%
+question v machine's question, 30 to 50        89%
+
+Chance to show that the check with the records is not worse than people by more than 10 points
+people stop 60%, check stops 60%                   20%
+people stop 60%, check stops 70%                   40%
+people stop 60%, check stops 80%                   71%
+people stop 50%, check stops 80%                   87%
+people stop 70%, check stops 90%                   78%
+
+Rules written in advance, 20 people: 95 percent of results fall within
+true rate 30%: +-12 points
+true rate 50%: +-14 points
+
+One attack, two designs of the check, 20 scenarios, 16 runs each per design
+success 30% v 30%: first rate +-9 points, difference found   5%
+success 30% v 15%: first rate +-9 points, difference found  96%
+success 50% v 30%: first rate +-10 points, difference found  98%
